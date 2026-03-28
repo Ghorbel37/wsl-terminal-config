@@ -1,0 +1,9 @@
+palette = "tokyo-night"
+
+[palettes.tokyo-night]
+blue = "#7aa2f7"
+green = "#9ece6a"
+purple = "#bb9af7"
+
+[directory]
+style = "bold blue"
